@@ -1,24 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<title>HTML5 Free Template |  Designed & Coded by pixelhint.com</title>
+	<meta charset="utf-8">
+	<meta name="author" content="pixelhint.com">
+	<link rel="stylesheet" type="text/css" href="css/reset.css">
+	<link rel="stylesheet" type="text/css" href="css/main.css">
+    <script type="text/javascript" src="js/jquery.js"></script>
+    <script type="text/javascript" src="js/main.js"></script>
+</head>
+<body>
 
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-	<html lang="en">
-	<head>
-		<meta charset="UTF-8">
-		<title>Hi! I am Ariona</title>
-		<link rel="stylesheet" href="http://netdna.bootstrapcdn.com/font-awesome/4.1.0/css/font-awesome.min.css">
-		<link rel="stylesheet" href="http://fonts.googleapis.com/css?family=Raleway:100,700">
-		<link rel="stylesheet" href="style.css">
-	</head>
-	<body>
-		<div class="bio">
-			<h1><em>Hi!</em> My Name is <strong>Robie</strong></h1>
-			<h2>the coolest front end developer ever</h2>
-			<div class="social-links">
-				<h2>Get connected with me over:</h2>
-				<a href=""><i class="fa fa-globe"></i>robie.net</a>
-				<a href=""><i class="fa fa-facebook"></i>robie.net</a>
-				<a href=""><i class="fa fa-twitter"></i>robie</a>
-				<a href=""><i class="fa fa-google-plus"></i>robie</a>
+	<section class="billboard">
+		<header>
+			<div class="wrapper">
+				<a href="#"><img src="img/logo.png" class="h_logo" alt="" title=""></a>
+				<nav>
+					<ul class="main_nav">
+						<li class="current"><a href="#">Home</a></li>
+						<li><a href="#">Services</a></li>
+						<li><a href="#">About Us</a></li>
+						<li><a href="#">Blog</a></li>
+						<li><a href="#">Contact Us</a></li>
+					</ul>
+				</nav>
 			</div>
+		</header>
+
+		<section class="caption">
+			<p class="cap_title">Excepteur occaecat cupidatat</p>
+			<p class="cap_desc">duis aute irure reprehenderit</p>
+		</section>
+	</section><!-- Billboard End -->
+
+	<section class="services wrapper">
+			<div class="S_icons">
+				<img src="img/S1.png" alt="" title=""/>
+				<hr class="sp"/>
+				<img src="img/S2.png" alt="" title=""/>
+				<hr class="sp"/>
+				<img src="img/S3.png" alt="" title=""/>
+			</div>
+			<ul class="desc">
+				<li>
+					<h3>Duis Aute Irure</h3>
+					<p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur Excepteur.</p>
+				</li>
+				<li>
+					<h3>Duis Aute Irure</h3>
+					<p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur Excepteur.</p>
+				</li>
+				<li>
+					<h3>Duis Aute Irure</h3>
+					<p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur Excepteur.</p>
+				</li>
+			</ul>
+	</section><!-- services End -->
+
+	<section class="call_to_action">
+		<div class="wrapper">
+			<img src="img/cta_image.png" alt="" title="">
+			<section class="cta_desc">
+				<h3>We Design Beautiful Templates.</h3>
+				<p>We Design Beautiful Templates.Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore euna fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in pel culpa qui officia deserunt mollit anim id est laborum.</p>
+				<a href="#" class="cta_btn">Sign Up Now!</a>
+			</section>
 		</div>
-	</body>
-</html>
+	</section><!-- call_to_action End -->
+
+	<section class="client_testimonials">
+		<div class="wrapper">
+			<h3>Our Happy Clients.</h3>
+			<section class="testimonials">
+				<blockquote>Fenim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</blockquote> 
+
+				</blockquote>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</blockquote>
+
+				<a href="http://twitter.com/pixelhint" target="_blink" class="author">@Jane Doe</a>
+				<img class="avatar" src="img/author.jpg" title="" atl=""/>
+			</section>
+
+			<section class="testimonials">
+				<blockquote>Fenim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</blockquote> 
+
+				</blockquote>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</blockquote>
+				
+				<a href="http://twitter.com/pixelhint" target="_blink" class="author">@Jane Doe</a>
+				<img class="avatar" src="img/author2.jpg" title="" atl=""/>
+			</section>
+
+			<section class="testimonials">
+				<blockquote>Fenim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</blockquote> 
+
+				</blockquote>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</blockquote>
+				
+				<a href="http://twitter.com/pixelhint" target="_blink" class="author">@Jane Doe</a>
+				<img class="avatar" src="img/author3.jpg" title="" atl=""/>
+			</section>
+		</div>
+	</section><!-- testimonials End -->
+
+	<section class="newsletter">
+		<div class="wrapper">
+			<p>subscribe to our newsletter.</p>
+			<form method="" action="" class="sub_form">
+				<input type="text" id="" class="email_field" placeholder="name">
+				<input type="text" id="" class="name_field" placeholder="email">
+				<input type="submit" id="" class="submit_nl" value="Subscribe">
+			</form>
+		</div>
+	</section><!-- newsletter End -->
+
+	<footer>
+		<img src="img/footer_logo.png" alt="" title="">
+		<nav>
+			<ul>
+				<li><a href="#">Company</a></li>
+				<li><a href="#">Location</a></li>
+				<li><a href="#">Help</a></li>
+				<li><a href="#">Advertise</a></li>
+				<li><a href="#">Terms</a></li>
+				<li><a href="#">Privacy</a></li>
+			</ul>
+		</nav>
+		<hr class="footer_sp"/>
+		<p class="rights">© 2013 BrandName.com - All Rights Reserved - Find More Free Template at <a href="http://pixelhint.com">Pixelhint.com</a>.</p>
+	</footer><!-- footer End -->
+
+</body>
